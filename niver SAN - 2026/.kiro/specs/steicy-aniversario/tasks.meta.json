@@ -1,0 +1,29 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "5.1 Implementar `src/components/scenery/StarField.tsx`, `SunOrb.tsx`, `MoonOrb.tsx` como SVG/CSS reutilizáveis (céu estrelado com brilho suave, Sol com respiração luminosa dourada, Lua prateada com iluminação sutil), parametrizáveis por tamanho/intensidade": [
+      {
+        "executionId": "827edfb3-2020-435e-882f-2e63847f7ac3",
+        "chatSessionId": "sess_d875a5fa-2736-47fe-88b4-d10acdc2bc85",
+        "timestamp": 1798495771184
+      },
+      {
+        "executionId": "827edfb3-2020-435e-882f-2e63847f7ac3",
+        "chatSessionId": "sess_d875a5fa-2736-47fe-88b4-d10acdc2bc85",
+        "timestamp": 1798495793330
+      },
+      {
+        "executionId": "827edfb3-2020-435e-882f-2e63847f7ac3",
+        "chatSessionId": "sess_d875a5fa-2736-47fe-88b4-d10acdc2bc85",
+        "timestamp": 1798496106780
+      }
+    ],
+    "5.2 Implementar `src/components/scenery/HeartParticles.tsx` com quantidade fixa pequena de partículas e `src/components/scenery/GoldDustTransition.tsx` para as partículas douradas da transição cinematográfica do capítulo 1": [
+      {
+        "executionId": "827edfb3-2020-435e-882f-2e63847f7ac3",
+        "chatSessionId": "sess_d875a5fa-2736-47fe-88b4-d10acdc2bc85",
+        "timestamp": 1798496116664
+      }
+    ]
+  }
+}
