@@ -32,6 +32,67 @@ Os parâmetros `REMETENTE`, `DESTINATARIO`, `LINK` e `SENHA` pulam a pergunta co
 make start LINK=https://hiago-math.github.io/san-bithday/
 ```
 
+Quando os parâmetros não são passados, o `start` pergunta, nesta ordem: **Remetente**, **Destinatario**, **Link do presente** e **Senha de app** (a digitação da senha não aparece na tela).
+
+Ao terminar com sucesso, o `start` imprime este resumo (os valores são os efetivos do container, inclusive os vindos do `.env`):
+
+```text
+Container no ar
+  Remetente: eu@gmail.com
+  Destinatario: ela@exemplo.com
+  Link: https://hiago-math.github.io/san-bithday/
+Envio: 29/12 as 00:00:01 (America/Sao_Paulo)
+Dicas: make log (acompanhar) | make test-now (testar agora)
+```
+
+A senha de app nunca é exibida. Se algum comando falhar, o resumo não aparece e o `make` mostra o erro.
+
+## Alvos de teste e resumos
+
+Todos os resumos abaixo só são impressos quando o comando principal termina com sucesso.
+
+### `make test-now`
+
+Envia um e-mail agora. Exige `REMETENTE` e `DESTINATARIO`; `SENHA` é opcional se `APP_PASSWORD` já estiver no container.
+
+```bash
+make test-now REMETENTE=eu@gmail.com DESTINATARIO=ela@exemplo.com SENHA=xxxxxxxxxxxxxxxx
+```
+
+Resumo:
+
+```text
+E-mail de teste disparado para ela@exemplo.com. Confira a caixa de entrada (e o spam).
+```
+
+### `make test-cron`
+
+Agenda o cron para hoje no horário informado (o e-mail sai em HH:MM:01). Exige `HORA`.
+
+```bash
+make test-cron HORA=20:50
+```
+
+Resumo:
+
+```text
+Cron de teste agendado para hoje as 20:50:01. Acompanhe com make log; depois rode make restore-cron.
+```
+
+### `make restore-cron`
+
+Volta a regra original (29/12 às 00:00).
+
+```bash
+make restore-cron
+```
+
+Resumo:
+
+```text
+Cron restaurado: envio em 29/12 as 00:00:01.
+```
+
 ## 4. Validar o horário
 
 ```bash
