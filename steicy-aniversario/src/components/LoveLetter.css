@@ -1,0 +1,135 @@
+/* Capítulo 6 — apenas transform/opacity nas animações (req. 7.2) */
+.chapter--5 {
+  padding: 0;
+}
+
+.loveletter {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  background: linear-gradient(180deg, var(--color-night-deep), var(--color-night));
+}
+
+.loveletter__moon {
+  position: relative;
+  z-index: 1;
+  margin-top: var(--spacing-l);
+  pointer-events: none;
+}
+
+.loveletter__glow {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 24rem;
+  height: 24rem;
+  margin-left: -12rem;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(245, 199, 107, 0.22) 0%,
+    rgba(245, 199, 107, 0) 70%
+  );
+  pointer-events: none;
+}
+
+.loveletter__content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 32rem;
+  padding: var(--spacing-m) var(--spacing-m) var(--spacing-xl);
+}
+
+.loveletter__card {
+  padding: var(--spacing-l) var(--spacing-m);
+  border: 1px solid rgba(245, 199, 107, 0.55);
+  border-radius: 16px;
+  background: rgba(20, 33, 61, 0.78);
+  box-shadow: 0 0 28px rgba(245, 199, 107, 0.22);
+  text-align: left;
+}
+
+.loveletter__paragraph {
+  margin: 0 0 var(--spacing-m);
+  white-space: pre-line;
+  font-family: var(--font-display);
+  font-size: var(--font-size-body);
+  line-height: 1.6;
+  color: var(--color-text);
+  animation: fade-up var(--duration-enter, 600ms) ease both;
+}
+
+.loveletter__paragraph:first-child {
+  color: var(--color-gold-soft);
+  font-size: var(--font-size-subtitle);
+}
+
+.loveletter__paragraph:last-child {
+  margin-bottom: 0;
+}
+
+.loveletter__finale {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-m);
+  margin-top: var(--spacing-l);
+  text-align: center;
+  animation: fade-up var(--duration-enter, 600ms) ease both;
+}
+
+.loveletter__heart {
+  display: inline-block;
+  font-size: 3rem;
+  line-height: 1;
+  color: var(--color-gold);
+  text-shadow: 0 0 18px rgba(245, 199, 107, 0.7);
+  animation: loveletter-heart-pulse 3.2s ease-in-out infinite;
+}
+
+.loveletter__finale-line {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--font-size-subtitle);
+  color: var(--color-gold-soft);
+}
+
+.loveletter__cta {
+  min-height: var(--touch-target);
+  padding: var(--spacing-s) var(--spacing-l);
+  border: 1px solid var(--color-gold);
+  border-radius: 999px;
+  background: rgba(8, 15, 37, 0.45);
+  color: var(--color-gold-soft);
+  font-family: var(--font-display);
+  font-size: var(--font-size-body);
+  box-shadow: 0 0 22px rgba(245, 199, 107, 0.3);
+}
+
+@keyframes loveletter-heart-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loveletter__heart {
+    animation: none;
+  }
+}
+
+html[data-reduced-motion="true"] .loveletter__heart {
+  animation: none;
+}

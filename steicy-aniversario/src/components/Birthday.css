@@ -1,0 +1,108 @@
+/* Capítulo 2 — apenas transform/opacity nas animações (req. 7.2) */
+.birthday {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  text-align: center;
+}
+
+.birthday__glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 90vmin;
+  height: 90vmin;
+  margin: -45vmin 0 0 -45vmin;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(245, 199, 107, 0.22) 0%,
+    rgba(245, 199, 107, 0) 70%
+  );
+  pointer-events: none;
+  z-index: 0;
+  animation: pulse-slow 6s ease-in-out infinite;
+}
+
+.birthday__content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-m);
+  width: 100%;
+  max-width: 28rem;
+  padding: var(--spacing-xl) var(--spacing-m);
+}
+
+.birthday__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--font-size-title);
+  color: var(--color-gold-soft);
+  text-shadow: 0 0 18px rgba(245, 199, 107, 0.45);
+  animation: fade-up var(--duration-enter, 600ms) ease both;
+}
+
+.birthday__subtitle {
+  margin: 0;
+  font-size: var(--font-size-body);
+  color: var(--color-text);
+  animation: fade-up var(--duration-enter, 600ms) ease 150ms both;
+}
+
+.birthday__photo {
+  position: relative;
+  width: min(72%, 18rem);
+  animation: fade-up var(--duration-enter, 600ms) ease 300ms both;
+}
+
+.birthday__frame {
+  width: 100%;
+  border: 3px solid var(--color-gold);
+  border-radius: var(--border-radius-card);
+  box-shadow:
+    0 0 0 6px rgba(245, 199, 107, 0.15),
+    0 0 32px rgba(245, 199, 107, 0.4),
+    0 18px 30px rgba(0, 0, 0, 0.45);
+}
+
+.birthday__sparkle {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  margin: -5px 0 0 -5px;
+  background: var(--color-gold-soft);
+  clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%);
+  filter: drop-shadow(0 0 4px var(--color-gold));
+  pointer-events: none;
+  animation: twinkle 2.6s ease-in-out infinite;
+  z-index: 2;
+}
+
+.birthday__body {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--font-size-subtitle);
+  color: var(--color-rose);
+  animation: fade-up var(--duration-enter, 600ms) ease 450ms both;
+}
+
+.birthday__cta {
+  min-height: var(--touch-target);
+  padding: var(--spacing-s) var(--spacing-l);
+  border: 1px solid var(--color-gold);
+  border-radius: 999px;
+  background: rgba(245, 199, 107, 0.12);
+  color: var(--color-gold-soft);
+  font-family: var(--font-display);
+  font-size: var(--font-size-subtitle);
+  box-shadow: 0 0 22px rgba(245, 199, 107, 0.3);
+  animation: fade-up var(--duration-enter, 600ms) ease 600ms both;
+}

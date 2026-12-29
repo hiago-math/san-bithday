@@ -1,0 +1,93 @@
+/* Capítulo 3 — apenas transform/opacity nas animações (req. 7.2) */
+.timeline {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  text-align: center;
+}
+.timeline__content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-m);
+  width: 100%;
+  max-width: 32rem;
+  padding: var(--spacing-xl) var(--spacing-m);
+}
+.timeline__track {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.timeline__milestone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-s);
+}
+.timeline__node {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  color: var(--color-rose);
+  border: 1px solid var(--color-gold);
+  background: rgba(245, 199, 107, 0.12);
+  box-shadow: 0 0 18px rgba(245, 199, 107, 0.45);
+  animation: pulse-slow 5s ease-in-out infinite;
+}
+.timeline__label {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--font-size-title);
+  color: var(--color-gold-soft);
+  text-shadow: 0 0 18px rgba(245, 199, 107, 0.45);
+  animation: fade-up var(--duration-enter, 600ms) ease both;
+}
+.timeline__body {
+  margin: 0;
+  font-size: var(--font-size-body);
+  color: var(--color-text);
+  animation: fade-up var(--duration-enter, 600ms) ease 150ms both;
+}
+.timeline__line {
+  width: 2px;
+  height: 4rem;
+  background: linear-gradient(
+    to bottom,
+    var(--color-gold),
+    var(--color-rose),
+    rgba(244, 184, 197, 0)
+  );
+  transform-origin: top;
+  animation: timeline-draw 800ms ease 300ms both;
+}
+.timeline__gallery {
+  width: 100%;
+}
+.timeline__closing {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--font-size-subtitle);
+  color: var(--color-gold-soft);
+  animation: fade-up var(--duration-enter, 600ms) ease 500ms both;
+}
+@keyframes timeline-draw {
+  from {
+    opacity: 0;
+    transform: scaleY(0);
+  }
+  to {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+}

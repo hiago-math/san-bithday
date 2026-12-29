@@ -1,0 +1,168 @@
+/* Capítulo 5 — apenas transform/opacity nas animações (req. 7.2) */
+.chapter--4 {
+  padding: 0;
+}
+
+.sunandmoon {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  text-align: center;
+  background: linear-gradient(180deg, var(--color-night-deep), var(--color-night));
+}
+
+.sunandmoon__stage {
+  position: relative;
+  z-index: 1;
+  flex: 0 0 auto;
+  width: 100%;
+  max-width: 28rem;
+  height: 11rem;
+  margin-top: var(--spacing-l);
+  pointer-events: none;
+}
+
+.sunandmoon__astro {
+  position: absolute;
+  top: 50%;
+  margin-top: -48px;
+  will-change: transform;
+}
+
+.sunandmoon__astro--sun {
+  left: 6%;
+  animation: sunandmoon-sun-approach 22s ease-in-out infinite alternate;
+}
+
+.sunandmoon__astro--moon {
+  right: 6%;
+  margin-top: -40px;
+  animation: sunandmoon-moon-approach 22s ease-in-out infinite alternate;
+}
+
+/* Movimento orbital lento: arco suave em direção ao centro */
+@keyframes sunandmoon-sun-approach {
+  0%   { transform: translate(0, 14px); }
+  50%  { transform: translate(calc(min(100vw, 28rem) * 0.28), -18px); }
+  100% { transform: translate(calc(min(100vw, 28rem) * 0.34), 6px); }
+}
+
+@keyframes sunandmoon-moon-approach {
+  0%   { transform: translate(0, -14px); }
+  50%  { transform: translate(calc(min(100vw, 28rem) * -0.28), 18px); }
+  100% { transform: translate(calc(min(100vw, 28rem) * -0.34), -6px); }
+}
+
+/* Brilho delicado no encontro (centro do palco) */
+.sunandmoon__meeting-glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 7rem;
+  height: 7rem;
+  margin: -3.5rem 0 0 -3.5rem;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(255, 227, 163, 0.55) 0%,
+    rgba(244, 184, 197, 0.2) 50%,
+    rgba(245, 199, 107, 0) 75%
+  );
+  opacity: 0;
+  animation: sunandmoon-glow 22s ease-in-out infinite alternate;
+}
+
+@keyframes sunandmoon-glow {
+  0%, 55% { opacity: 0; transform: scale(0.6); }
+  100%    { opacity: 1; transform: scale(1.1); }
+}
+
+/* Movimento reduzido: composição estática já "encontrada" */
+@media (prefers-reduced-motion: reduce) {
+  .sunandmoon__astro--sun  { animation: none; transform: translate(calc(min(100vw, 28rem) * 0.3), 0); }
+  .sunandmoon__astro--moon { animation: none; transform: translate(calc(min(100vw, 28rem) * -0.3), 0); }
+  .sunandmoon__meeting-glow { animation: none; opacity: 0.8; }
+}
+
+html[data-reduced-motion="true"] .sunandmoon__astro--sun  { animation: none; transform: translate(calc(min(100vw, 28rem) * 0.3), 0); }
+html[data-reduced-motion="true"] .sunandmoon__astro--moon { animation: none; transform: translate(calc(min(100vw, 28rem) * -0.3), 0); }
+html[data-reduced-motion="true"] .sunandmoon__meeting-glow { animation: none; opacity: 0.8; }
+
+.sunandmoon__content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-m);
+  width: 100%;
+  max-width: 28rem;
+  padding: var(--spacing-m) var(--spacing-m) var(--spacing-xl);
+}
+
+.sunandmoon__lines {
+  min-height: 10rem;
+}
+
+.sunandmoon__line {
+  margin: 0 0 var(--spacing-s);
+  font-family: var(--font-display);
+  font-size: var(--font-size-subtitle);
+  color: var(--color-text);
+  text-shadow: 0 1px 8px rgba(8, 15, 37, 0.7);
+  animation: fade-up var(--duration-enter, 600ms) ease both;
+}
+
+.sunandmoon__line--sun {
+  color: var(--color-gold-soft);
+}
+
+.sunandmoon__line--moon {
+  color: #dbe6f2;
+}
+
+.sunandmoon__pendants {
+  display: flex;
+  gap: var(--spacing-l);
+  justify-content: center;
+  animation: fade-up var(--duration-enter, 600ms) ease both;
+}
+
+.pendant--sun {
+  filter: drop-shadow(0 0 8px rgba(245, 199, 107, 0.6));
+}
+
+.pendant--moon {
+  filter: drop-shadow(0 0 8px rgba(200, 216, 232, 0.5));
+}
+
+.sunandmoon__necklace-slot {
+  width: 100%;
+  max-width: 280px;
+  margin-inline: auto;
+}
+
+.sunandmoon__necklace-note {
+  margin: var(--spacing-s) 0 0;
+  text-align: center;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.sunandmoon__cta {
+  min-height: var(--touch-target);
+  padding: var(--spacing-s) var(--spacing-l);
+  border: 1px solid var(--color-gold);
+  border-radius: 999px;
+  background: rgba(8, 15, 37, 0.45);
+  color: var(--color-gold-soft);
+  font-family: var(--font-display);
+  font-size: var(--font-size-body);
+  box-shadow: 0 0 22px rgba(245, 199, 107, 0.3);
+  animation: fade-up var(--duration-enter, 600ms) ease both;
+}

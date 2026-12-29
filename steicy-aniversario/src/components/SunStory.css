@@ -1,0 +1,121 @@
+/* Capítulo 4 — apenas transform/opacity nas animações (req. 7.2) */
+.chapter--3 {
+  padding: 0;
+}
+
+.sunstory {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  text-align: center;
+}
+
+.sunstory__sky {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.sunstory__sky--night {
+  background: linear-gradient(180deg, var(--color-night-deep), var(--color-night));
+}
+
+/* Amanhecer: aparece gradualmente sobre a noite (opacity 0 → 1) */
+.sunstory__sky--dawn {
+  background: linear-gradient(
+    180deg,
+    #2a2f5a 0%,
+    #8a5a7a 45%,
+    #f4b8c5 80%,
+    #ffe3a3 100%
+  );
+  opacity: 0;
+  animation: sunstory-dawn 14s ease-in-out 0.5s forwards;
+}
+
+@keyframes sunstory-dawn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 0.85;
+  }
+}
+
+/* Movimento reduzido: sem animação, exibe direto o amanhecer */
+@media (prefers-reduced-motion: reduce) {
+  .sunstory__sky--dawn {
+    opacity: 0.85;
+  }
+}
+
+html[data-reduced-motion="true"] .sunstory__sky--dawn {
+  opacity: 0.85;
+}
+
+.sunstory__sun {
+  position: absolute;
+  top: 4%;
+  left: 50%;
+  margin-left: -90px;
+  z-index: 1;
+  pointer-events: none;
+  filter: drop-shadow(0 0 28px rgba(245, 199, 107, 0.55));
+  animation: float 8s ease-in-out infinite;
+}
+
+.sunstory__content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-m);
+  width: 100%;
+  max-width: 28rem;
+  padding: var(--spacing-xl) var(--spacing-m);
+}
+
+.sunstory__photo {
+  width: min(62%, 15rem);
+  animation: fade-up var(--duration-enter, 600ms) ease both;
+}
+
+.sunstory__lines {
+  min-height: 9rem;
+}
+
+.sunstory__line {
+  margin: 0 0 var(--spacing-s);
+  font-family: var(--font-display);
+  font-size: var(--font-size-subtitle);
+  color: var(--color-text);
+  text-shadow: 0 1px 8px rgba(8, 15, 37, 0.7);
+  animation: fade-up var(--duration-enter, 600ms) ease both;
+}
+
+.sunstory__line--highlight {
+  font-size: var(--font-size-title);
+  letter-spacing: 0.04em;
+  color: var(--color-gold-soft);
+  text-shadow: 0 0 18px rgba(245, 199, 107, 0.6), 0 1px 8px rgba(8, 15, 37, 0.7);
+}
+
+.sunstory__cta {
+  min-height: var(--touch-target);
+  padding: var(--spacing-s) var(--spacing-l);
+  border: 1px solid var(--color-gold);
+  border-radius: 999px;
+  background: rgba(8, 15, 37, 0.45);
+  color: var(--color-gold-soft);
+  font-family: var(--font-display);
+  font-size: var(--font-size-body);
+  box-shadow: 0 0 22px rgba(245, 199, 107, 0.3);
+  animation: fade-up var(--duration-enter, 600ms) ease both;
+}

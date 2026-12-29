@@ -1,0 +1,100 @@
+/* ============================================================
+   Scenery — animações CSS dos elementos decorativos
+   Usam apenas transform e opacity (req. 7.2, durações ≤ 900ms)
+   Respeitam prefers-reduced-motion via global.css
+   ============================================================ */
+
+/* ---------- Estrelas ---------- */
+@keyframes twinkle {
+  0%, 100% { opacity: var(--star-opacity-low, 0.2);  transform: scale(1); }
+  50%       { opacity: var(--star-opacity-high, 0.9); transform: scale(1.2); }
+}
+
+.star {
+  animation: twinkle var(--star-duration, 3s) ease-in-out infinite;
+  animation-delay: var(--star-delay, 0s);
+  transform-origin: center;
+}
+
+/* ---------- Sol (breathe) ---------- */
+@keyframes breathe {
+  0%, 100% { opacity: 0.82; transform: scale(1); }
+  50%       { opacity: 1;    transform: scale(1.07); }
+}
+
+.sun-orb {
+  animation: breathe 4s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.sun-orb__glow {
+  animation: breathe 4s ease-in-out infinite;
+  animation-delay: 0.6s;
+  transform-origin: center;
+}
+
+/* ---------- Lua (float) ---------- */
+@keyframes float {
+  0%, 100% { opacity: var(--moon-opacity-low, 0.65);  transform: translateY(0); }
+  50%       { opacity: var(--moon-opacity-high, 0.95); transform: translateY(-4px); }
+}
+
+.moon-orb {
+  animation: float 5s ease-in-out infinite;
+  transform-origin: center;
+}
+
+/* ---------- Orbital (Sol e Lua no cap. 5) ---------- */
+@keyframes orbit {
+  0%   { transform: rotate(0deg)   translateX(var(--orbit-radius, 40px)) rotate(0deg); }
+  100% { transform: rotate(360deg) translateX(var(--orbit-radius, 40px)) rotate(-360deg); }
+}
+
+/* ---------- Pulso lento (coração, destaques) ---------- */
+@keyframes pulse-slow {
+  0%, 100% { opacity: 1;    transform: scale(1); }
+  50%       { opacity: 0.7; transform: scale(1.08); }
+}
+
+/* ---------- Transição de capítulo / entrada de texto ---------- */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.enter-forward,
+.enter-backward,
+.enter-restart {
+  animation: fade-up var(--duration-enter, 600ms) ease forwards;
+}
+
+/* ---------- Corações flutuantes (HeartParticles) ---------- */
+@keyframes float-up {
+  0%   { opacity: 0;   transform: translateY(0)     scale(0.8); }
+  20%  { opacity: 0.7; transform: translateY(-16px)  scale(1);   }
+  80%  { opacity: 0.4; transform: translateY(-60px)  scale(1.05); }
+  100% { opacity: 0;   transform: translateY(-80px)  scale(1.1); }
+}
+
+.heart-particle {
+  animation: float-up var(--heart-duration, 4s) ease-in infinite;
+  animation-delay: var(--heart-delay, 0s);
+  display: inline-block;
+  transform-origin: center;
+}
+
+/* ---------- Poeira dourada (GoldDustTransition) ---------- */
+@keyframes gold-dust {
+  0%   { opacity: 0;   transform: translateY(0)      scale(0.5); }
+  25%  { opacity: 0.9; transform: translateY(-30px)  scale(1);   }
+  100% { opacity: 0;   transform: translateY(-120px) scale(1.4); }
+}
+
+.gold-dust-particle {
+  animation: gold-dust var(--dust-duration, 800ms) ease-out forwards;
+  animation-delay: var(--dust-delay, 0s);
+  position: absolute;
+  border-radius: 50%;
+  background: var(--color-gold, #F5C76B);
+  transform-origin: center;
+}

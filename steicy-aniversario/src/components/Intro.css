@@ -1,0 +1,116 @@
+/* Capítulo 1 — apenas transform/opacity nas animações (req. 7.2) */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.chapter--0 {
+  padding: 0;
+}
+
+.intro {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  text-align: center;
+}
+
+.intro__astros {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.intro__moon,
+.intro__sun {
+  position: absolute;
+  filter: drop-shadow(0 0 18px rgba(245, 199, 107, 0.35));
+}
+
+.intro__moon {
+  top: 8%;
+  left: 10%;
+}
+
+.intro__sun {
+  top: 12%;
+  right: 8%;
+}
+
+.intro__content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-l);
+  max-width: 34rem;
+  padding: 0 var(--spacing-m);
+  /* reserva espaço para a sequência não "pular" o layout */
+  min-height: 14rem;
+  justify-content: center;
+}
+
+.intro__line {
+  margin: 0 0 var(--spacing-s);
+  font-family: var(--font-display);
+  font-size: var(--font-size-subtitle);
+  color: var(--color-text);
+  animation: fade-up var(--duration-enter, 600ms) ease both;
+}
+
+.intro__line--name {
+  font-size: var(--font-size-hero);
+  color: var(--color-gold-soft);
+  text-shadow: 0 0 18px rgba(245, 199, 107, 0.45);
+}
+
+.intro__cta {
+  min-height: var(--touch-target);
+  padding: var(--spacing-s) var(--spacing-l);
+  border: 1px solid var(--color-gold);
+  border-radius: 999px;
+  background: rgba(245, 199, 107, 0.12);
+  color: var(--color-gold-soft);
+  font-family: var(--font-display);
+  font-size: var(--font-size-subtitle);
+  box-shadow: 0 0 22px rgba(245, 199, 107, 0.3);
+  animation: fade-up var(--duration-enter, 600ms) ease both;
+}
+
+.intro__cta:disabled {
+  cursor: default;
+}
+
+/* Botão "Iniciar" discreto, centralizado e de baixo contraste */
+.intro__start {
+  position: relative;
+  z-index: 2;
+  padding: var(--spacing-s) var(--spacing-m);
+  border: 1px solid rgba(255, 227, 163, 0.35);
+  border-radius: 999px;
+  color: var(--color-gold-soft);
+  font-size: var(--font-size-small);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+
+.intro__start:hover,
+.intro__start:focus-visible {
+  opacity: 1;
+}

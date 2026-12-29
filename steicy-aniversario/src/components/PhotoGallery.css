@@ -1,0 +1,35 @@
+/* Álbum de memórias — apenas transform/opacity nas animações (req. 7.2) */
+.photo-gallery {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--spacing-s);
+  align-items: start;
+}
+.photo-gallery__card {
+  min-width: 0;
+  opacity: 0;
+  animation: photo-gallery-enter var(--duration-enter, 600ms) ease forwards;
+}
+.photo-gallery__card--large {
+  grid-column: 1 / -1;
+}
+@keyframes photo-gallery-enter {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .photo-gallery__card {
+    animation: none;
+    opacity: 1;
+  }
+}
