@@ -1,0 +1,619 @@
+{
+  "pbtResults": {
+    "5.5 Escrever testes de propriedade da sequência temporizada e do movimento reduzido": {
+      "status": "passed",
+      "lastRunTimestamp": 1798498213077
+    },
+    "8.3 Escrever testes de propriedade da galeria e do álbum": {
+      "status": "passed",
+      "lastRunTimestamp": 1798498948894
+    },
+    "12.2 Escrever testes de propriedade e casos-limite do controle de música": {
+      "status": "passed",
+      "lastRunTimestamp": 1798500280234
+    },
+    "13.3 Escrever testes de propriedade do filtro de cópia e da coerência da distribuição": {
+      "status": "passed",
+      "lastRunTimestamp": 1798500796734
+    }
+  },
+  "executionHistory": {
+    "5.1 Implementar `src/components/scenery/StarField.tsx`, `SunOrb.tsx`, `MoonOrb.tsx` como SVG/CSS reutilizáveis (céu estrelado com brilho suave, Sol com respiração luminosa dourada, Lua prateada com iluminação sutil), parametrizáveis por tamanho/intensidade": [
+      {
+        "executionId": "827edfb3-2020-435e-882f-2e63847f7ac3",
+        "chatSessionId": "sess_d875a5fa-2736-47fe-88b4-d10acdc2bc85",
+        "timestamp": 1798495771184
+      },
+      {
+        "executionId": "827edfb3-2020-435e-882f-2e63847f7ac3",
+        "chatSessionId": "sess_d875a5fa-2736-47fe-88b4-d10acdc2bc85",
+        "timestamp": 1798495793330
+      },
+      {
+        "executionId": "827edfb3-2020-435e-882f-2e63847f7ac3",
+        "chatSessionId": "sess_d875a5fa-2736-47fe-88b4-d10acdc2bc85",
+        "timestamp": 1798496106780
+      }
+    ],
+    "5.2 Implementar `src/components/scenery/HeartParticles.tsx` com quantidade fixa pequena de partículas e `src/components/scenery/GoldDustTransition.tsx` para as partículas douradas da transição cinematográfica do capítulo 1": [
+      {
+        "executionId": "827edfb3-2020-435e-882f-2e63847f7ac3",
+        "chatSessionId": "sess_d875a5fa-2736-47fe-88b4-d10acdc2bc85",
+        "timestamp": 1798496116664
+      },
+      {
+        "executionId": "71faf61b-d443-4958-a53d-a7762f91a421",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798497533609
+      },
+      {
+        "executionId": "71faf61b-d443-4958-a53d-a7762f91a421",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798497540598
+      },
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798497744862
+      },
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798497825182
+      }
+    ],
+    "5.5 Escrever testes de propriedade da sequência temporizada e do movimento reduzido": [
+      {
+        "executionId": "71faf61b-d443-4958-a53d-a7762f91a421",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798497534208
+      },
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798498066428
+      },
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798498223236
+      }
+    ],
+    "5.6 Escrever testes unitários de cenografia e animações": [
+      {
+        "executionId": "71faf61b-d443-4958-a53d-a7762f91a421",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798497534530
+      },
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798498227459
+      },
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798498432826
+      }
+    ],
+    "6.2 Escrever testes de renderização do capítulo 1": [
+      {
+        "executionId": "71faf61b-d443-4958-a53d-a7762f91a421",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798497534667
+      },
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798498562816
+      },
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798498631462
+      }
+    ],
+    "7.2 Escrever testes de renderização do capítulo 2": [
+      {
+        "executionId": "71faf61b-d443-4958-a53d-a7762f91a421",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798497534801
+      },
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798498707730
+      },
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798498748583
+      }
+    ],
+    "8.3 Escrever testes de propriedade da galeria e do álbum": [
+      {
+        "executionId": "71faf61b-d443-4958-a53d-a7762f91a421",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798497534946
+      },
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798498904635
+      },
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798498959099
+      }
+    ],
+    "9.2 Escrever testes de renderização do capítulo 4": [
+      {
+        "executionId": "71faf61b-d443-4958-a53d-a7762f91a421",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798497535078
+      },
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798499313437
+      },
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798499377244
+      }
+    ],
+    "10.3 Escrever testes de renderização do capítulo 5": [
+      {
+        "executionId": "71faf61b-d443-4958-a53d-a7762f91a421",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798497535208
+      },
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798499838215
+      },
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798499920327
+      }
+    ],
+    "11.3 Escrever testes de renderização da carta": [
+      {
+        "executionId": "71faf61b-d443-4958-a53d-a7762f91a421",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798497535344
+      },
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798500080352
+      },
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798500160859
+      }
+    ],
+    "12.2 Escrever testes de propriedade e casos-limite do controle de música": [
+      {
+        "executionId": "71faf61b-d443-4958-a53d-a7762f91a421",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798497535476
+      },
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798500236936
+      },
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798500293986
+      },
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798500555761
+      },
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798500729102
+      }
+    ],
+    "13.3 Escrever testes de propriedade do filtro de cópia e da coerência da distribuição": [
+      {
+        "executionId": "71faf61b-d443-4958-a53d-a7762f91a421",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798497535600
+      },
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798500732409
+      },
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798500809084
+      }
+    ],
+    "13.4 Escrever teste de integração do site sem nenhuma foto": [
+      {
+        "executionId": "71faf61b-d443-4958-a53d-a7762f91a421",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798497535721
+      },
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798500814051
+      },
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798500945735
+      }
+    ],
+    "15.3 Escrever verificação estática do workflow de deploy": [
+      {
+        "executionId": "71faf61b-d443-4958-a53d-a7762f91a421",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798497535885
+      },
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798501263036
+      },
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798501303319
+      }
+    ],
+    "0. Dockerizar o ambiente de desenvolvimento": [
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798497654381
+      },
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798497739091
+      }
+    ],
+    "5.3 Implementar `src/components/ReducedMotionGate.tsx` lendo `prefers-reduced-motion` via `matchMedia` e provendo contexto que desativa animações/temporizações; adicionar regras CSS globais (`animation: none; transition-duration: 0.01ms;`) sob a classe/atributo de movimento reduzido": [
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798497830058
+      },
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798497954170
+      }
+    ],
+    "5.4 Implementar `src/hooks/useTimedSequence.ts` com o contrato do design: sem habilitação por interação não avança; habilitado avança linha a linha até saturar; com movimento reduzido exibe todas as linhas integralmente": [
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798497958896
+      },
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798498061955
+      }
+    ],
+    "5. Implementar a cenografia compartilhada e o respeito a movimento reduzido": [
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798498433085
+      }
+    ],
+    "6.1 Implementar `src/components/Intro.tsx`: tela cheia com céu estrelado, Lua e Sol artísticos com brilho dourado suave, sequência temporizada iniciada somente pelo botão \"Iniciar\" discreto (interação) com os três textos do capítulo e CTA \"Abrir meu presente ✨\" que dispara `onNavigate(\"next\")` com transição de partículas douradas": [
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798498438899
+      },
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798498558648
+      }
+    ],
+    "6. Implementar o capítulo 1 — \"Uma surpresa para você\"": [
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798498631624
+      }
+    ],
+    "7.1 Implementar `src/components/Birthday.tsx`: título e subtítulo do capítulo, foto em destaque do `heroSlot` com moldura dourada elegante, iluminação suave, profundidade discreta, pequenas estrelas animadas, texto \"Feliz 26 anos, meu amor!\" e CTA \"Continue nossa história ❤️\"": [
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798498637231
+      },
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798498703390
+      }
+    ],
+    "7. Implementar o capítulo 2 — \"26 voltas ao redor do Sol ☀️\"": [
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798498748745
+      }
+    ],
+    "8.1 Implementar `src/components/Timeline.tsx`: marco \"Fevereiro de 2018\" com a frase do design, linha do tempo visual romântica e frase final de fechamento; sem datas/acontecimentos inventados (conteúdo só da configuração)": [
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798498754424
+      },
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798498833080
+      }
+    ],
+    "8.2 Implementar `src/components/PhotoGallery.tsx`: álbum de memórias com um cartão por slot de `timelineSlots`, tamanhos variados, entrada progressiva das fotos e placeholders identificados quando indisponíveis": [
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798498837949
+      },
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798498900432
+      }
+    ],
+    "8. Implementar o capítulo 3 — \"Desde fevereiro de 2018\"": [
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798498959273
+      }
+    ],
+    "9.1 Implementar `src/components/SunStory.tsx`: cenário com Sol dourado brilhando suavemente, fundo em transição gradual noite→amanhecer, sequência das quatro mensagens com destaque dourado delicado na linha final e fotografia de Steicy do `sunStorySlot` integrada ao cenário": [
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798498964888
+      },
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798499308741
+      }
+    ],
+    "9. Implementar o capítulo 4 — \"Você é a minha luz\"": [
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798499377614
+      }
+    ],
+    "10.1 Implementar `src/components/SunAndMoon.tsx`: composição cinematográfica com movimento orbital lento dos astros, aproximação simbólica com brilho delicado no encontro sem sobrepor textos, sequência dos textos do Sol e da Lua do design e representação simbólica SVG dos pingentes": [
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798499383445
+      },
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798499562759
+      }
+    ],
+    "10.2 Reservar espaço opcional da foto do colar no capítulo 5 usando `necklaceSlot` (`colar`): foto real quando disponível ou placeholder identificado com a nota do design; nunca simular foto do colar real": [
+      {
+        "executionId": "b86814ae-92b2-4a3d-ad67-a5a69e205f9b",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798499568012
+      },
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798499595622
+      },
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798499833599
+      }
+    ],
+    "10. Implementar o capítulo 5 — \"O Sol e a Lua\"": [
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798499920507
+      }
+    ],
+    "11.1 Implementar `src/components/LoveLetter.tsx`: céu noturno com estrelas, Lua e iluminação dourada, cartão elegante de carta renderizando os parágrafos da configuração sem transformação (`white-space: pre-line` quando necessário), revelação gradual que respeita Reduced_Motion": [
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798499926528
+      },
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798500012136
+      }
+    ],
+    "11.2 Adicionar ao capítulo 6 a mensagem final \"Feliz aniversário, Steicy! ❤️\", coração dourado pulsando lentamente e o CTA \"Rever nossa história ☀️🌙\" disparando `onNavigate(\"restart\")`": [
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798500017529
+      },
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798500075571
+      }
+    ],
+    "11. Implementar o capítulo 6 — \"Minha carta para você\"": [
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798500160999
+      }
+    ],
+    "12.1 Implementar `src/components/MusicControl.tsx` com estados `hidden | paused | playing`, botão discreto para ativar/pausar/retomar, reprodução somente após clique e `catch` silencioso (sem propagação de erro) para qualquer falha de áudio; componente não renderiza quando o áudio não é declarado": [
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798500166966
+      },
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798500232117
+      }
+    ],
+    "12. Implementar o controle de música opcional": [
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798500294224
+      }
+    ],
+    "13.1 Copiar de `fotos/` (raiz do workspace) para `steicy-aniversario/public/images/` apenas arquivos terminados em `.jpg` cujo nome não contenha `Zone.Identifier`, renomeando 6 arquivos escolhidos para `steicy-01.jpg`…`steicy-06.jpg` e 2 para `casal-01.jpg`, `casal-02.jpg`; não copiar nada para `colar.jpg` (slot permanece placeholder)": [
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798500300629
+      },
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798500337365
+      }
+    ],
+    "13.2 Registrar em `AVAILABLE_IMAGE_FILES` (`src/config/photos.ts`) os nomes canônicos copiados e preencher `PhotosConfig` (hero, sunStory, timelineSlots com os 8 slots) para que todos os slots steicy/casal fiquem disponíveis e `colar` permaneça placeholder": [
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798500343693
+      },
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798500555184
+      }
+    ],
+    "13. Copiar as fotografias reais do workspace para o projeto": [
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798500945937
+      }
+    ],
+    "14. Checkpoint intermediário — qualidade e build": [
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798500950895
+      },
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798501002042
+      }
+    ],
+    "15.1 Criar `.github/workflows/deploy.yml` disparando em `push` na `main`: `actions/checkout@v4`, `actions/setup-node@v4`, build, `actions/configure-pages@v5`, `actions/upload-pages-artifact@v3`, `actions/deploy-pages@v4`; permissões mínimas (`contents: read`, `pages: write`, `id-token: write`); nenhum token/segredo": [
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798501009032
+      },
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798501143625
+      }
+    ],
+    "15.2 Revisar todos os caminhos do app e do `index.html` para uso exclusivo da base `/steicy-aniversario/` (sem URLs absolutas de domínio); validar com `vite preview` dentro do Docker (`docker compose run --rm --service-ports app npm run preview -- --host`)": [
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798501150264
+      },
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798501257081
+      }
+    ],
+    "15. Preparar a implantação no GitHub Pages": [
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798501303497
+      }
+    ],
+    "16.1 Criar `steicy-aniversario/README.md` com as seções exigidas: descrição do presente, instalação das dependências, pré-requisito único: Docker; execução local (`docker compose up`, `docker compose run --rm app npm test`), sem instalar Node, adicionar/trocar fotografias (nomes canônicos dos slots e `AVAILABLE_IMAGE_FILES`), adicionar música (`public/audio/musica.mp3`), personalizar textos (`src/config/content.ts`), gerar build de produção, publicar no GitHub Pages (criar repositório `steicy-aniversario`, enviar o código, habilitar Pages com fonte \"GitHub Actions\", conferir `https://USUARIO.github.io/steicy-aniversario/`) e como atualizar o site depois": [
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798501311628
+      },
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798501347729
+      }
+    ],
+    "16. Escrever o README em português do Brasil para iniciante": [
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798501347924
+      }
+    ],
+    "17. Checkpoint final — verificação completa antes da entrega": [
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798501353318
+      },
+      {
+        "executionId": "1371dd08-7e42-4b87-b8a0-78e74db737a2",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798501442295
+      }
+    ],
+    "18. Criar Makefile para testar localmente via Docker": [
+      {
+        "executionId": "a885c965-dff4-40ba-9337-7c5113a3ecfe",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798501544906
+      },
+      {
+        "executionId": "a885c965-dff4-40ba-9337-7c5113a3ecfe",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798501552225
+      },
+      {
+        "executionId": "a885c965-dff4-40ba-9337-7c5113a3ecfe",
+        "chatSessionId": "sess_3b8ec0a2-7859-4d8a-b483-a31651d148a3",
+        "timestamp": 1798501715878
+      }
+    ]
+  }
+}

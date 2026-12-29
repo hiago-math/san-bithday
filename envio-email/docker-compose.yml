@@ -1,0 +1,12 @@
+services:
+  envio-email:
+    build: .
+    container_name: envio-email
+    env_file: .env
+    environment:
+      - TZ=America/Sao_Paulo
+      # Sem valor: usa a variável do shell (informada no make start) se existir; senão fica a do .env.
+      - SENDER_EMAIL
+      - RECIPIENT_EMAIL
+      - APP_PASSWORD
+    restart: unless-stopped

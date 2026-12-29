@@ -1,0 +1,249 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Alterar `base` para `\"/san-bithday/\"` em `APP/vite.config.ts`": [
+      {
+        "executionId": "4fbf0639-5ed2-4a82-9a0a-3fdf09cd1e2f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798502327045
+      },
+      {
+        "executionId": "4fbf0639-5ed2-4a82-9a0a-3fdf09cd1e2f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798502335466
+      },
+      {
+        "executionId": "4fbf0639-5ed2-4a82-9a0a-3fdf09cd1e2f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798502347742
+      }
+    ],
+    "1.2 Buscar no código e nos testes ocorrências de `/steicy-aniversario/` e ajustar as que dependem da Base; confirmar que nenhum caminho de mídia é absoluto": [
+      {
+        "executionId": "4fbf0639-5ed2-4a82-9a0a-3fdf09cd1e2f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798502327375
+      },
+      {
+        "executionId": "4fbf0639-5ed2-4a82-9a0a-3fdf09cd1e2f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798502351774
+      },
+      {
+        "executionId": "4fbf0639-5ed2-4a82-9a0a-3fdf09cd1e2f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798502400586
+      }
+    ],
+    "1.3 Rodar `tsc --noEmit` e `vitest --run`; corrigir falhas causadas pela troca": [
+      {
+        "executionId": "4fbf0639-5ed2-4a82-9a0a-3fdf09cd1e2f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798502327668
+      },
+      {
+        "executionId": "4fbf0639-5ed2-4a82-9a0a-3fdf09cd1e2f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798502404052
+      },
+      {
+        "executionId": "c309f30d-0c5a-4a5e-8695-b039b49d7e0c",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798502617463
+      }
+    ],
+    "2.1 Executar as tasks 13.1 e 13.2 da spec `steicy-aniversario` (copiar para `APP/public/images/` com nomes canônicos e preencher `AVAILABLE_IMAGE_FILES`), usando `niver SAN - 2026/fotos/` como origem": [
+      {
+        "executionId": "4fbf0639-5ed2-4a82-9a0a-3fdf09cd1e2f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798502328402
+      },
+      {
+        "executionId": "8caaff21-711d-4e3b-b690-a78e5d4efd31",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798502865129
+      },
+      {
+        "executionId": "8caaff21-711d-4e3b-b690-a78e5d4efd31",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798503163845
+      }
+    ],
+    "2.2 Criar ou ajustar `.gitignore` na raiz do Git com `node_modules/`, `dist/` e `*Zone.Identifier`; confirmar com `git status` que nenhum `Zone.Identifier` e nenhum `dist/` entram no commit": [
+      {
+        "executionId": "4fbf0639-5ed2-4a82-9a0a-3fdf09cd1e2f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798502328693
+      },
+      {
+        "executionId": "8caaff21-711d-4e3b-b690-a78e5d4efd31",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798503171959
+      },
+      {
+        "executionId": "8caaff21-711d-4e3b-b690-a78e5d4efd31",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798503198046
+      }
+    ],
+    "3.1 Criar `.github/workflows/deploy.yml` conforme o design (gatilhos `push` na `main` e `workflow_dispatch`, `npm ci`, `test:run`, `build`, artefato `APP/dist`, permissões mínimas, `concurrency`)": [
+      {
+        "executionId": "4fbf0639-5ed2-4a82-9a0a-3fdf09cd1e2f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798502329004
+      },
+      {
+        "executionId": "8caaff21-711d-4e3b-b690-a78e5d4efd31",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798503207925
+      },
+      {
+        "executionId": "8caaff21-711d-4e3b-b690-a78e5d4efd31",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798503271355
+      }
+    ],
+    "3.2 Escrever o teste estático do workflow em `APP/src/deploy/workflow.test.ts`": [
+      {
+        "executionId": "4fbf0639-5ed2-4a82-9a0a-3fdf09cd1e2f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798502329910
+      },
+      {
+        "executionId": "8caaff21-711d-4e3b-b690-a78e5d4efd31",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798503286771
+      },
+      {
+        "executionId": "b060bd70-0944-4e02-9812-e72532e5d151",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798503417793
+      },
+      {
+        "executionId": "b060bd70-0944-4e02-9812-e72532e5d151",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798503552209
+      }
+    ],
+    "4.1 Rodar `npm run build` em `APP` e verificar que `dist/index.html` usa `/san-bithday/` e que `dist/images/` contém as fotos canônicas": [
+      {
+        "executionId": "4fbf0639-5ed2-4a82-9a0a-3fdf09cd1e2f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798502330354
+      },
+      {
+        "executionId": "b060bd70-0944-4e02-9812-e72532e5d151",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798503559491
+      },
+      {
+        "executionId": "b060bd70-0944-4e02-9812-e72532e5d151",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798503585201
+      }
+    ],
+    "4.2 Rodar `vite preview` e conferir `http://localhost:4173/san-bithday/` (fotos e estilos carregam; `colar` segue como placeholder)": [
+      {
+        "executionId": "4fbf0639-5ed2-4a82-9a0a-3fdf09cd1e2f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798502330619
+      },
+      {
+        "executionId": "b060bd70-0944-4e02-9812-e72532e5d151",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798503593756
+      },
+      {
+        "executionId": "b060bd70-0944-4e02-9812-e72532e5d151",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798503630881
+      }
+    ],
+    "5.1 Criar ou atualizar `APP/README.md` (seção de publicação) com o repositório `san-bithday`, a estrutura em subpasta, Settings → Pages → Source: \"GitHub Actions\", a URL `https://hiago-math.github.io/san-bithday/`, como atualizar o site e onde acompanhar a Action; avisar que o repositório precisa ser público no plano gratuito": [
+      {
+        "executionId": "4fbf0639-5ed2-4a82-9a0a-3fdf09cd1e2f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798502330834
+      },
+      {
+        "executionId": "b060bd70-0944-4e02-9812-e72532e5d151",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798503640709
+      },
+      {
+        "executionId": "b060bd70-0944-4e02-9812-e72532e5d151",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798503687475
+      }
+    ],
+    "5.2 Atualizar `requirements.md`, `design.md` e `tasks.md` da spec `steicy-aniversario`, trocando `/steicy-aniversario/` por `/san-bithday/` onde se refere à Base ou ao repositório, e marcando as tasks 15 e 16.1 como substituídas por esta spec": [
+      {
+        "executionId": "4fbf0639-5ed2-4a82-9a0a-3fdf09cd1e2f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798502331059
+      },
+      {
+        "executionId": "b060bd70-0944-4e02-9812-e72532e5d151",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798503703975
+      },
+      {
+        "executionId": "b060bd70-0944-4e02-9812-e72532e5d151",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798503810595
+      }
+    ],
+    "6. Checkpoint final": [
+      {
+        "executionId": "4fbf0639-5ed2-4a82-9a0a-3fdf09cd1e2f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798502331274
+      },
+      {
+        "executionId": "b060bd70-0944-4e02-9812-e72532e5d151",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798503822421
+      },
+      {
+        "executionId": "b060bd70-0944-4e02-9812-e72532e5d151",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798503903012
+      }
+    ],
+    "1. Alinhar a Base ao repositório": [
+      {
+        "executionId": "c309f30d-0c5a-4a5e-8695-b039b49d7e0c",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798502617666
+      }
+    ],
+    "2. Preparar as fotos para o build": [
+      {
+        "executionId": "8caaff21-711d-4e3b-b690-a78e5d4efd31",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798503198226
+      }
+    ],
+    "3. Criar o workflow de deploy": [
+      {
+        "executionId": "b060bd70-0944-4e02-9812-e72532e5d151",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798503552407
+      }
+    ],
+    "4. Validar o build localmente": [
+      {
+        "executionId": "b060bd70-0944-4e02-9812-e72532e5d151",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798503631036
+      }
+    ],
+    "5. Atualizar documentação": [
+      {
+        "executionId": "b060bd70-0944-4e02-9812-e72532e5d151",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798503810749
+      }
+    ]
+  }
+}

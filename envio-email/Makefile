@@ -1,0 +1,44 @@
+SHELL := /bin/bash
+SERVICE := envio-email
+
+.PHONY: start test-now test-cron restore-cron log
+
+# Sobe (ou recria) o container, perguntando remetente, destinatario e senha de app.
+# Enter em branco mantem o valor do .env. Parametros REMETENTE, DESTINATARIO e SENHA pulam a pergunta.
+start:
+	@r="$(REMETENTE)"; d="$(DESTINATARIO)"; s="$(SENHA)"; \
+	[ -z "$$r" ] && read -r -p "Remetente (Gmail): " r; \
+	[ -z "$$d" ] && read -r -p "Destinatario: " d; \
+	if [ -z "$$s" ]; then read -r -s -p "Senha de app: " s; echo; fi; \
+	[ -n "$$r" ] && export SENDER_EMAIL="$$r"; \
+	[ -n "$$d" ] && export RECIPIENT_EMAIL="$$d"; \
+	[ -n "$$s" ] && export APP_PASSWORD="$$s"; \
+	docker compose up -d --build
+
+# Envia um e-mail agora, sobrescrevendo remetente, destinatario e senha de app.
+# Uso: make test-now REMETENTE=eu@gmail.com DESTINATARIO=ela@exemplo.com SENHA=xxxxxxxxxxxxxxxx
+# SENHA e opcional se APP_PASSWORD ja estiver no container.
+test-now:
+ifndef REMETENTE
+	$(error Informe REMETENTE. Ex.: make test-now REMETENTE=eu@gmail.com DESTINATARIO=ela@exemplo.com SENHA=xxxx)
+endif
+ifndef DESTINATARIO
+	$(error Informe DESTINATARIO. Ex.: make test-now REMETENTE=eu@gmail.com DESTINATARIO=ela@exemplo.com SENHA=xxxx)
+endif
+	docker compose exec -e SENDER_EMAIL="$(REMETENTE)" -e RECIPIENT_EMAIL="$(DESTINATARIO)" $(if $(SENHA),-e APP_PASSWORD="$(SENHA)") $(SERVICE) python /app/enviar.py
+
+# Agenda o cron para HOJE no horario informado (fuso do container), so para teste.
+# Uso: make test-cron HORA=20:50   (o e-mail sai em HH:MM:01)
+test-cron:
+ifndef HORA
+	$(error Informe HORA. Ex.: make test-cron HORA=20:50)
+endif
+	docker compose exec $(SERVICE) sh -c 'echo "$(word 2,$(subst :, ,$(HORA))) $(word 1,$(subst :, ,$(HORA))) $$(date +%-d) $$(date +%-m) * root /usr/local/bin/python /app/enviar.py >> /var/log/cron.log 2>&1" > /etc/cron.d/aniversario && cat /etc/cron.d/aniversario && date'
+
+# Volta a regra original (00:00 de 29/12).
+restore-cron:
+	docker compose exec $(SERVICE) sh -c 'echo "0 0 29 12 * root /usr/local/bin/python /app/enviar.py >> /var/log/cron.log 2>&1" > /etc/cron.d/aniversario && cat /etc/cron.d/aniversario'
+
+# Acompanha o log do cron (Ctrl+C para sair).
+log:
+	docker compose exec $(SERVICE) tail -n 50 -f /var/log/cron.log
