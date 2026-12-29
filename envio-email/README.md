@@ -22,6 +22,16 @@ Preencha `SENDER_EMAIL`, `APP_PASSWORD`, `RECIPIENT_EMAIL` e `GIFT_URL`.
 docker compose up -d --build
 ```
 
+### Alternativa: `make start`
+
+O `make start` sobe (ou recria) o container e pergunta remetente, destinatário, link do presente e senha de app. Enter vazio mantém o valor do `.env`.
+
+Os parâmetros `REMETENTE`, `DESTINATARIO`, `LINK` e `SENHA` pulam a pergunta correspondente. `LINK` vira a variável `GIFT_URL` no container. Se `LINK` for omitido, o make pergunta "Link do presente:".
+
+```bash
+make start LINK=https://hiago-math.github.io/san-bithday/
+```
+
 ## 4. Validar o horário
 
 ```bash

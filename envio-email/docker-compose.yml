@@ -9,4 +9,5 @@ services:
       - SENDER_EMAIL
       - RECIPIENT_EMAIL
       - APP_PASSWORD
+      - GIFT_URL
     restart: unless-stopped

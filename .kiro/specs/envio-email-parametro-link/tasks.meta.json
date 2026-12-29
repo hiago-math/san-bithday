@@ -1,0 +1,73 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Adicionar o parâmetro `LINK` ao alvo `start` do Makefile": [
+      {
+        "executionId": "a202a07e-5a99-47b3-9886-3b32d0a1ee0f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798504649056
+      },
+      {
+        "executionId": "a202a07e-5a99-47b3-9886-3b32d0a1ee0f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798504657745
+      },
+      {
+        "executionId": "a202a07e-5a99-47b3-9886-3b32d0a1ee0f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798504684136
+      }
+    ],
+    "2. Repassar `GIFT_URL` no docker-compose": [
+      {
+        "executionId": "a202a07e-5a99-47b3-9886-3b32d0a1ee0f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798504649301
+      },
+      {
+        "executionId": "a202a07e-5a99-47b3-9886-3b32d0a1ee0f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798504659039
+      },
+      {
+        "executionId": "a202a07e-5a99-47b3-9886-3b32d0a1ee0f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798504684419
+      }
+    ],
+    "3. Atualizar a documentação": [
+      {
+        "executionId": "a202a07e-5a99-47b3-9886-3b32d0a1ee0f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798504649483
+      },
+      {
+        "executionId": "a202a07e-5a99-47b3-9886-3b32d0a1ee0f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798504690961
+      },
+      {
+        "executionId": "a202a07e-5a99-47b3-9886-3b32d0a1ee0f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798504709740
+      }
+    ],
+    "4. Validação final": [
+      {
+        "executionId": "a202a07e-5a99-47b3-9886-3b32d0a1ee0f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798504649714
+      },
+      {
+        "executionId": "a202a07e-5a99-47b3-9886-3b32d0a1ee0f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798504716979
+      },
+      {
+        "executionId": "a202a07e-5a99-47b3-9886-3b32d0a1ee0f",
+        "chatSessionId": "sess_f1d91339-aabd-4237-90c9-465559b70273",
+        "timestamp": 1798504734660
+      }
+    ]
+  }
+}

@@ -31,7 +31,7 @@ def main():
     msg["To"] = recipient
 
     msg.set_content(
-        "Feliz Aniversário!\n\n"
+        "Feliz Aniversário, MEU LOVE!\n\n"
         "Preparei um presente especial para você. Acesse o link abaixo:\n"
         f"{gift_url}\n"
     )

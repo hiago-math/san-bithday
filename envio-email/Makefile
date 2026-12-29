@@ -3,16 +3,18 @@ SERVICE := envio-email
 
 .PHONY: start test-now test-cron restore-cron log
 
-# Sobe (ou recria) o container, perguntando remetente, destinatario e senha de app.
-# Enter em branco mantem o valor do .env. Parametros REMETENTE, DESTINATARIO e SENHA pulam a pergunta.
+# Sobe (ou recria) o container, perguntando remetente, destinatario, link do presente e senha de app.
+# Enter em branco mantem o valor do .env. Parametros REMETENTE, DESTINATARIO, LINK e SENHA pulam a pergunta.
 start:
-	@r="$(REMETENTE)"; d="$(DESTINATARIO)"; s="$(SENHA)"; \
+	@r="$(REMETENTE)"; d="$(DESTINATARIO)"; s="$(SENHA)"; l="$(LINK)"; \
 	[ -z "$$r" ] && read -r -p "Remetente (Gmail): " r; \
 	[ -z "$$d" ] && read -r -p "Destinatario: " d; \
+	[ -z "$$l" ] && read -r -p "Link do presente: " l; \
 	if [ -z "$$s" ]; then read -r -s -p "Senha de app: " s; echo; fi; \
 	[ -n "$$r" ] && export SENDER_EMAIL="$$r"; \
 	[ -n "$$d" ] && export RECIPIENT_EMAIL="$$d"; \
 	[ -n "$$s" ] && export APP_PASSWORD="$$s"; \
+	[ -n "$$l" ] && export GIFT_URL="$$l"; \
 	docker compose up -d --build
 
 # Envia um e-mail agora, sobrescrevendo remetente, destinatario e senha de app.
